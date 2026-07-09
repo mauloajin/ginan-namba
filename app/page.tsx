@@ -7,7 +7,6 @@ const store = {
   area: "大阪市中央区難波千日前・難波",
   address: "〒542-0075 大阪府大阪市中央区難波千日前5-8",
   phone: "06-6964-8085",
-  reservationPhone: "050-5600-7310",
   officialUrl: "https://www.antique-dining.com/namba.html",
   reservationUrl: "https://tabelog.com/osaka/A2701/A270202/27135450/",
   mapUrl: "https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E5%87%BA%E6%B1%81%E3%81%A7%E9%A3%9F%E3%81%B9%E3%82%8B%E4%B8%B2%E3%81%8B%E3%81%A4%E3%81%A8%E9%87%9C%E3%82%81%E3%81%97%E3%81%AE%E5%B0%82%E9%96%80%E5%BA%97%20%E3%81%8E%E3%82%93%E5%BA%B5%20%E9%9B%A3%E6%B3%A2",
@@ -180,7 +179,6 @@ const keywords = [
   "photo menu Namba restaurant",
   "大阪市中央区難波千日前5-8",
   "06-6964-8085",
-  "050-5600-7310",
   "難波 水曜定休 居酒屋",
   "土曜 16時30分 開店 難波",
   "難波 17時 オープン",
@@ -401,8 +399,8 @@ export default function Home() {
             <dd>{store.phone}</dd>
           </div>
           <div>
-            <dt>予約・お問い合わせ</dt>
-            <dd>{store.reservationPhone}</dd>
+            <dt>お問い合わせ</dt>
+            <dd>{store.phone}</dd>
           </div>
           <div>
             <dt>営業時間</dt>
