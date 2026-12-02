@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://ginan-namba-osaka.vercel.app/:path*",
+      "permanent": true
+    }
+  ]
+}
